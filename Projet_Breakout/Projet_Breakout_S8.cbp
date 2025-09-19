@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Projet_Breakout_S8" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Projet_Breakout_S8" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="C:/Users/PC20/OneDrive/Documents/02-Travail/École/INSA_2024_2025/S8/Programmation Interface Graphique/TP1_PIG/codeblocks/glfw-3.4/include" />
+				</Compiler>
+				<Linker>
+					<Add option="-lgdi32" />
+					<Add option="-luser32" />
+					<Add library="C:/GLFW/lib/libglfw3.a" />
+					<Add library="opengl32" />
+					<Add library="glfw3" />
+					<Add library="gdi32" />
+					<Add library="user32" />
+					<Add directory="C:/GLFW/lib" />
+					<Add directory="C:/Users/PC20/OneDrive/Documents/02-Travail/École/INSA_2024_2025/S8/Programmation Interface Graphique/TP1_PIG/codeblocks/glfw-3.4/lib" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Projet_Breakout_S8" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add directory="C:/GLFW/include" />
+		</Compiler>
+		<Linker>
+			<Add library="C:/GLFW/lib/libglfw3.a" />
+			<Add library="C:/GLFW/lib/libglfw3dll.a" />
+			<Add library="C:/Program Files/CodeBlocks/MinGW/x86_64-w64-mingw32/lib/libopengl32.a" />
+			<Add directory="C:/GLFW/lib" />
+		</Linker>
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

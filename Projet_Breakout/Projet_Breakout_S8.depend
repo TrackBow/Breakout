@@ -1,0 +1,111 @@
+# depslib dependency file v1.0
+1746723411 source:c:\users\pc20\onedrive\documents\02-travail\École\insa_2024_2025\s8\programmation interface graphique\projet_breakout_s8\main.c
+	"stb_image.h"
+	"stb_easy_font.h"
+	<GLFW/glfw3.h>
+	<GL/gl.h>
+	<stdio.h>
+	<time.h>
+	<stdlib.h>
+	<math.h>
+
+1740044837 c:\glfw-3.4\include\glfw\glfw3.h
+	<stddef.h>
+	<stdint.h>
+	<vulkan/vulkan.h>
+	<GLES/gl.h>
+	<GLES/glext.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<GLES3/gl3.h>
+	<GLES2/gl2ext.h>
+	<GLES3/gl31.h>
+	<GLES2/gl2ext.h>
+	<GLES3/gl32.h>
+	<GLES2/gl2ext.h>
+	<OpenGL/gl3.h>
+	<OpenGL/gl3ext.h>
+	<GL/glcorearb.h>
+	<GL/glext.h>
+	<OpenGL/glu.h>
+	<GL/glu.h>
+	<OpenGL/gl.h>
+	<GL/gl.h>
+	<GL/glext.h>
+
+1745678499 c:\glfw\include\glfw\glfw3.h
+	<stddef.h>
+	<stdint.h>
+	<vulkan/vulkan.h>
+	<GLES/gl.h>
+	<GLES/glext.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<GLES3/gl3.h>
+	<GLES2/gl2ext.h>
+	<GLES3/gl31.h>
+	<GLES2/gl2ext.h>
+	<GLES3/gl32.h>
+	<GLES2/gl2ext.h>
+	<OpenGL/gl3.h>
+	<OpenGL/gl3ext.h>
+	<GL/glcorearb.h>
+	<GL/glext.h>
+	<OpenGL/glu.h>
+	<GL/glu.h>
+	<OpenGL/gl.h>
+	<GL/gl.h>
+	<GL/glext.h>
+
+1746110528 c:\users\pc20\onedrive\documents\02-travail\École\insa_2024_2025\s8\programmation interface graphique\projet_breakout_s8\stb_easy_font.h
+	<stdlib.h>
+	<math.h>
+
+1746196607 c:\users\pc20\onedrive\documents\02-travail\École\insa_2024_2025\s8\programmation interface graphique\projet_breakout_s8\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1746723952 source:c:\users\pc20\onedrive\bureau\projet_breakout_s8\main.c
+	"stb_image.h"
+	"stb_easy_font.h"
+	<GLFW/glfw3.h>
+	<GL/gl.h>
+	<stdio.h>
+	<time.h>
+	<stdlib.h>
+	<math.h>
+
+1746196606 c:\users\pc20\onedrive\bureau\projet_breakout_s8\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1746110528 c:\users\pc20\onedrive\bureau\projet_breakout_s8\stb_easy_font.h
+	<stdlib.h>
+	<math.h>
+
