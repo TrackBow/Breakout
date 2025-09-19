@@ -4,8 +4,9 @@ A classic Breakout game developed as a student project, using C++.
 
 ## 📸 Screenshot / GIF
 
-![Gameplay GIF](link_to_your_gif_or_screenshot.gif)
-*(To add a GIF: record your screen playing, convert it to GIF using a site like ezgif.com, upload the GIF file to your repository, and replace the link above with the link to your file!)*
+<img width="1031" height="996" alt="image" src="https://github.com/user-attachments/assets/aadcbc0e-de18-40da-888f-fe3d4469ee4c" />
+<img width="1035" height="1005" alt="image" src="https://github.com/user-attachments/assets/a094bccf-6368-4352-af98-ac7a2cd0531c" />
+<img width="1010" height="1010" alt="image" src="https://github.com/user-attachments/assets/57def7b5-a839-4232-897e-6ce2dc478483" />
 
 ---
 
